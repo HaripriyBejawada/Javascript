@@ -1,0 +1,21 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+nav{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    background-color: black;
+}
+ul li{
+    list-style: none;
+   color: #fff;
+   font-size: 25px;
+   cursor: pointer;
+   transition: all 0.3s ease;
+}
+ul li:hover{
+    color: blue;
+}
